@@ -2,9 +2,9 @@
   "iOS": {
     "product": "iOS",
     "device_id": "iPhone18,3",
-    "version": "27.2.1",
-    "build": "24B156",
-    "release_date": "2026-11-09T18:27:41Z",
-    "filesize": 13070345960
+    "version": "27.3",
+    "build": "24C69",
+    "release_date": "2026-12-14T18:21:08Z",
+    "filesize": 13428934521
   }
 }
