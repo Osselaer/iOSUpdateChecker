@@ -5,10 +5,24 @@
         <link>https://osselaer.github.io/iOSUpdateChecker/feed.xml</link>
         <description>Alertes mises à jour iOS publiques</description>
         <language>fr-FR</language>
-        <lastBuildDate>Mon, 14 Dec 2026 20:03:37 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 23:33:33 +0000</lastBuildDate>
         <atom:link href="https://osselaer.github.io/iOSUpdateChecker/feed.xml" rel="self" type="application/rss+xml"/>
         
     <item>
+        <title>iOS 27.3.1 (24C101)</title>
+        <link>https://support.apple.com/en-us/111900</link>
+        <guid isPermaLink="false">iOS-27.3.1-24C101</guid>
+        <pubDate>Mon, 21 Dec 2026 23:33:33 +0000</pubDate>
+        <description><![CDATA[
+            <p><strong>iOS 27.3.1</strong> est disponible.</p>
+            <ul>
+                <li><strong>Build :</strong> 24C101</li>
+                <li><strong>Date :</strong> 21/12/2026</li>
+                <li><strong>Taille :</strong> 13.3 GB</li>
+            </ul>
+        ]]></description>
+    </item>
+        <item>
         <title>iOS 27.3 (24C69)</title>
         <link>https://support.apple.com/en-us/111900</link>
         <guid isPermaLink="false">iOS-27.3-24C69</guid>
